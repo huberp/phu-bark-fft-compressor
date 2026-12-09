@@ -51,6 +51,8 @@ target_link_libraries(phu-bark-fft-compressor
         juce::juce_recommended_warning_flags
 )
 
+phu_add_juce_pch(phu-bark-fft-compressor)
+
 # Intel MKL support
 if(USE_INTEL_MKL AND MKL_FOUND)
     target_compile_definitions(phu-bark-fft-compressor PRIVATE JUCE_DSP_USE_INTEL_MKL=1)

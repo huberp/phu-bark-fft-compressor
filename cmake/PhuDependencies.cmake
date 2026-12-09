@@ -47,7 +47,7 @@ macro(_phu_fetch_dependency NAME DEFAULT_REPO DEFAULT_TAG EXCLUDE)
 endmacro()
 
 macro(phu_fetch_juce)
-    _phu_fetch_dependency(JUCE "https://github.com/juce-framework/JUCE.git" "8.0.15" FALSE ${ARGN})
+    _phu_fetch_dependency(JUCE "https://github.com/juce-framework/JUCE.git" "9.0.7" FALSE ${ARGN})
 endmacro()
 
 macro(phu_fetch_audio_lib)

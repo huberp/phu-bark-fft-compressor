@@ -13,7 +13,8 @@ endif()
 # =============================================================================
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 include(PhuDependencies)
-phu_fetch_juce(TAG 9.0.4)
+include(PhuPrecompiledHeaders)
+phu_fetch_juce(TAG 9.0.7)
 phu_fetch_audio_lib(TAG main)
 
 # =============================================================================
