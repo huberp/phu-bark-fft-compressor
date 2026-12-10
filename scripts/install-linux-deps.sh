@@ -31,6 +31,7 @@ apt-get install -y \
     libxcomposite-dev \
     libxcursor-dev \
     libxext-dev \
+    libxi-dev \
     libxinerama-dev \
     libxrandr-dev \
     libxrender-dev
